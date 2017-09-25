@@ -5,7 +5,7 @@
 
 
 
-# Qtum区块链指南0.1
+# Qtum区块链指南
 
   Qtum区块链，又称为量子链，是一个基于未花费交易输出(Unspent Transaction Output，UTXO)和权益证明(Proof of Stake，PoS)的智能合约平台，融合了比特币和以太坊生态系统各自的优点 。智能合约可以应用在诸多行业，如金融科技，物联网和身份认证等。智能合约的核心技术是分布式账本，也就是我们常常提到的区块链。Qtum区块链实现了完整的智能合约功能，通过账户抽象层(Account Abstraction Layer，AAL)技术把UTXO模型转换成可供以太坊虚拟机(Ethereum Virtual Machine，EVM)执行智能合约的账户模型，合约开发者不需关心对合约操作相关的UTXO转换细节，即可使用EVM的特性进行开发而且兼容现有以太坊的智能合约。
 
