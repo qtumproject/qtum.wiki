@@ -1,5 +1,4 @@
 
-# QTUM WALLET TUTORIAL
 *****
 
 
