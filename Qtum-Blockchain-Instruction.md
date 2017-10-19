@@ -667,14 +667,18 @@ PC钱包部署智能合约
 和callcontract一样可以通过qt钱包在本地调用智能合约相关函数或公共变量，其执行不会影响到链上的智能合约状态，一般用来查看智能合约在Qtum链上执行某个函数之后的结果。点击Call按钮切换到本地执行合约界面，把Contract Address、Data Hex填好，Sender Address可选设置，最后点击Call Contract完成智能合约相关功能调用，合约执行的结果会在弹出的对话框中显示出来。
 
 ![](http://img.codeface.cn/3e9a34b59f2bf8d6979c9d1fef080ff6.png)
+
 本地调用智能合约
 
 ### 与以太坊智能合约的不同
 
 #### msg.value
 
-在qtum智能合约中，msg.value 使用的单位是 Satoshi, 即聪, 1 qtum = 10^8 聪； 而在以太坊中，msg.value 使用的单位是 wei， 1 ether = 10^18 wei 。
-如果你在qtum智能合约中使用了ether关键字，那么它实际相当于10^10qtum。
+在 qtum 智能合约中，msg.value 使用的单位是 Satoshi, 即聪, 1 qtum = 10^8 聪； 而在以太坊中，msg.value 使用的单位是 wei， 1 ether = 10^18 wei 。
+
+如果你在 Qtum 智能合约中使用了 ether 关键字，那么它实际相当于10^10 qtum。
+
+在 Qtum 上发行合约代币时， 推荐将 `decimals` 设置为 8 。
 
 #### address 类型参数
 
@@ -682,6 +686,6 @@ PC钱包部署智能合约
 
 #### 获取 event log
 
-启动 qtumd 或者 qtum-qt 的时候使用`-logevents`参数，然后可以使用 `qtum-cli searchlogs` 或者 `qtum-cli gettransactionreceipt` 获取 event log 。
+启动 qtumd 或者 qtum-qt 的时候使用 `-logevents` 参数，然后使用 `qtum-cli searchlogs` 或者 `qtum-cli gettransactionreceipt` 获取 event log 。
 
 
