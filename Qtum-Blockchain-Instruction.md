@@ -669,4 +669,19 @@ PC钱包部署智能合约
 ![](http://img.codeface.cn/3e9a34b59f2bf8d6979c9d1fef080ff6.png)
 本地调用智能合约
 
+### 与以太坊智能合约的不同
+
+#### msg.value
+
+在qtum智能合约中，msg.value 使用的单位是 Satoshi, 即聪, 1 qtum = 10^8 聪； 而在以太坊中，msg.value 使用的单位是 wei， 1 ether = 10^18 wei 。
+如果你在qtum智能合约中使用了ether关键字，那么它实际相当于10^10qtum。
+
+#### address 类型参数
+
+调用智能合约，传递address类型参数的时候，需要使用hash160地址，而不是Q开头的qtum地址。可以使用`qtum-cli gethexaddress`命令将qtum地址转换为hash160地址。
+
+#### 获取 event log
+
+启动 qtumd 或者 qtum-qt 的时候使用`-logevents`参数，然后可以使用 `qtum-cli searchlogs` 或者 `qtum-cli gettransactionreceipt` 获取 event log 。
+
 
