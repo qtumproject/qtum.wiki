@@ -649,26 +649,27 @@ callcontract 2d4b6564a012ae1383854ac48574c2248660d897 70a08231000000000000000000
 在PC钱包(qtum-qt软件)上可以通过GUI实现和qtum-cli同样的智能合约的部署、交互等功能。
 
 #### 部署智能合约
-部署合约都是要和Qtum链上进行交互的，因此连接到一个全节点，由于PC钱包本身是一个全节点，因此不需要另外运行qtumd之类的节点。在PC钱包左边点击Smart Contract按钮出现智能合约功能界面，点击Create后，把4.1节编译的字节码拷贝在Bytecode输入框。对应qtum-cli createcontract命令参数，界面下面的GasLimit、GasPrice、和Sender Address可以设置。最后点击Create Contract按钮，就会生成一个合约交易，把合约部署到Qtum链上，弹出的对话框显示了发送者、合约地址等相关信息。
+部署合约都是要和Qtum链上进行交互的，因此连接到一个全节点，由于PC钱包本身是一个全节点，因此不需要另外运行qtumd之类的节点。在PC钱包左边点击Smart Contract按钮出现智能合约功能界面，点击Create后，把4.1节编译的字节码拷贝在Bytecode输入框，同时把ABI也放入对应的输入框。对应qtum-cli createcontract命令参数，界面下面的GasLimit、GasPrice、和Sender Address可以设置。最后点击Create Contract按钮，就会生成一个合约交易，把合约部署到Qtum链上，弹出的对话框显示了发送者、合约地址等相关信息。
 
-![](http://img.codeface.cn/642409b927e8a0266d8e85aee8a4e2be.png)
+![](http://img.codeface.cn/70f84c79a0e1db99e55ec7532414a6cf.jpg)
 PC钱包部署智能合约
 
 
 #### 和智能合约交互
 
-和智能合约的交互，同样要连接Qtum节点，通过PC钱包就可以了。生成需要交互的函数或公共变量的ABI数据可以参考4.3.1节。点击Sendto切换到合约交易生成界面，把Contract Address、Data Hex填好，GasLimit、GasPrice、和Sender Address可以根据需要设置。点击Send To Contract按钮即生成了合约交易，	完成和Qtum链上智能合约交互。
+和智能合约的交互，同样要连接Qtum节点，通过PC钱包就可以了。生成需要交互的函数或公共变量的ABI数据可以参考4.3.1节。点击Sendto切换到合约交易生成界面，把Contract Address、ABI填好，从Functtion选择要调用的函数，有函数参数的话，在address dest面填写参数，GasLimit、GasPrice、和Sender Address可以根据需要设置。点击Send To Contract按钮即生成了合约交易，	完成和Qtum链上智能合约交互。
 
-![](http://img.codeface.cn/a06274f6635c52c6df96a799e39b0c51.png)
+![](http://img.codeface.cn/82a885c486be6cdcd81e2d5afec7e6b6.jpg)
 和智能合约交互
 
 ####查看智能合约执行结果
 
-和callcontract一样可以通过qt钱包在本地调用智能合约相关函数或公共变量，其执行不会影响到链上的智能合约状态，一般用来查看智能合约在Qtum链上执行某个函数之后的结果。点击Call按钮切换到本地执行合约界面，把Contract Address、Data Hex填好，Sender Address可选设置，最后点击Call Contract完成智能合约相关功能调用，合约执行的结果会在弹出的对话框中显示出来。
+和callcontract一样可以通过qt钱包在本地调用智能合约相关函数或公共变量，其执行不会影响到链上的智能合约状态，一般用来查看智能合约在Qtum链上执行某个函数之后的结果。点击Call按钮切换到本地执行合约界面，把Contract Address、、ABI填好，有函数参数的话，在address dest面填写参数，从Functtion选择要调用的函数，Sender Address可选设置，最后点击Call Contract完成智能合约相关功能调用，合约执行的结果会在弹出的对话框中显示出来。
 
-![](http://img.codeface.cn/3e9a34b59f2bf8d6979c9d1fef080ff6.png)
-
+![](http://img.codeface.cn/9e238f422eb6a5d73136078633b00b9d.jpg)
 本地调用智能合约
+
+
 
 ### 与以太坊智能合约的不同
 
