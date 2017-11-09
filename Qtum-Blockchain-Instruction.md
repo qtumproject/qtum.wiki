@@ -469,11 +469,11 @@ qtum-qt钱包支持完整功能的全节点，支持钱包应用。PC钱包数�
 3.	点击Choose可以选择交易费用
 4.	点击底下的Send按钮完成交易
 
-![](http://img.codeface.cn/869e0d73c54ba779f2b35de8f9576dad.png)
+![](http://img.codeface.cn/711ecc0656f3ee20430885bc9915aded.jpg)
 发送QTUM
 
 
-![](http://img.codeface.cn/6489ec0bb4c81190e45a8d7e9ba33e87.png)
+![](http://img.codeface.cn/7e1fb8a219c7b34103eb67ebc4b6f322.jpg)
 选择手续费
 
 #### 接收Qtum
