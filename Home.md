@@ -16,7 +16,7 @@
 - [Deploying a custom token to Qtum](https://blog.qtum.org/qtum-custom-token-walkthrough-467d725fa27d)
 - [Early example faucet contract](http://earlz.net/view/2017/06/30/2144/the-qtum-sparknet-faucet)
 - [Unofficial Qtum Hello World tutorial](https://steemit.com/qtum/@cryptominder/quantum-qtum-blockchain-developer-tutorial-hello-world)
-- How to develop a Qtum Dapp: https://github.com/hayeah/qtum-dapp-counter#developing-the-dapp-ui
+- [How to develop a Qtum Dapp] (https://github.com/hayeah/qtum-dapp-counter#developing-the-dapp-ui)
 
 ### General Info about Qtum:
 
