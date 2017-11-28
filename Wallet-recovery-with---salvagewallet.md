@@ -4,7 +4,7 @@ This is an advanced and very useful way to recover your wallet, it can solve a n
  * Fix a broken wallet
  * Fixes wallet startup issues
 
-### PLEASE MAKE SURE TO BACKUP YOUR WALLET BEFORE USING --salvagewallet 
+### PLEASE MAKE SURE TO BACKUP YOUR WALLET BEFORE USING --salvagewallet. It is very likely to corrupt your wallet!
 
 ***
 
