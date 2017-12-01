@@ -136,7 +136,7 @@ After the backup’s name is entered and we’ve verified the route where the wa
 
 There’s currently no option to restore a backup from the UI, we need to do it manually. Please close the wallet before doing this. 
 
-**On Windows: **
+** On Windows: **
 
 ​	Go to %appdata%/Qtum and copy the wallet.dat to that folder, here’s some screenshots showing the process *(we’re assuming the wallet is already backed up to the Documents folder)*:
 
