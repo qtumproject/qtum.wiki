@@ -6,6 +6,7 @@
 - [Official Qtum VPS staking guide](https://github.com/qtumproject/qtum/wiki/How-to-Stake-QTUM-using-a-Linux-Virtual-Private-Server-(VPS)) 
 - [Official wallet recovery tutorial](https://github.com/qtumproject/qtum/wiki/Wallet-recovery-with---salvagewallet)
 - [How to Add Nodes](https://github.com/qtumproject/qtum/wiki/Adding-nodes)
+- [Official QRC20 guide](https://blog.qtum.org/qtum-core-qrc-20-tokens-1c2734d6290c) 
 - [Official Qtum Mobile Wallet Usage Guide](https://github.com/qtumproject/qtum/wiki/Qtum-Mobile-wallet-tutorial)
 - [Unofficial Qtum staking tutorial](https://steemit.com/qtum/@cryptominder/qtum-staking-tutorial-using-qtum-qt)
 - [Unofficial Qtum staking tutorial on Raspberry Pi](https://steemit.com/qtum/@cryptominder/qtum-staking-tutorial-using-qtumd-on-a-raspberry-pi-3)
