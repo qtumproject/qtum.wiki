@@ -69,6 +69,20 @@ Once we finish the update, let's proceed to installing dependencies and cloning 
 ### Build on Ubuntu
 
 ```
+
+### Enabling SWAP
+
+##### This step is necessary as most VPS don't come with SWAP enabled and it'll cause low-ram compilation errors, here's how to create SWAP.
+
+dd if=/dev/zero of=/swapfile bs=1M count=2048
+ chmod 600 /swapfile
+mkswap /swapfile
+swapon /swapfile
+echo "/swapfile none swap defaults 0 0" >> /etc/fstab
+This creates a 2GB swap file which will allow you to build and run Qtum without issues.
+
+### Compiling Qtum
+
 This is a quick start script for compiling Qtum on  Ubuntu
 
 
