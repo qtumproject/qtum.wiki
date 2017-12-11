@@ -675,9 +675,11 @@ PC钱包部署智能合约
 
 #### msg.value
 
-在 qtum 智能合约中，msg.value 使用的单位是 Satoshi, 即聪, 1 qtum = 10^8 聪； 而在以太坊中，msg.value 使用的单位是 wei， 1 ether = 10^18 wei 。
+在 qtum 智能合约中，msg.value 使用的单位是 Satoshi, 即聪, 1 qtum = 10^8 聪； 而在以太坊中，msg.value 使用的单位是 wei， 1 ether = 10^18 wei 。 
 
 如果你在 Qtum 智能合约中使用了 ether 关键字，那么它实际相当于10^10 qtum。
+
+为了避免不必要的麻烦，请不要使用 wei、ether 等单位，而是直接使用数字。
 
 在 Qtum 上发行合约代币时， 推荐将 `decimals` 设置为 8 。
 
