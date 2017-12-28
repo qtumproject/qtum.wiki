@@ -1,4 +1,3 @@
-
 *****
 
 
@@ -44,7 +43,7 @@ On the left side of the wallet, we can find basic wallet functionality such as:
 
 On the send menu, we have different functions, all are quite basic to learn and use.
 
-[Receive](http://92.222.69.86/images/5.png)
+![Receive](http://92.222.69.86/images/5.png)
 
 ![Receive](http://92.222.69.86/images/6.png)
 
@@ -114,9 +113,9 @@ After the password is entered and accepted, the wallet will restart and it'll be
 
 ### Wallet Backup
 
+It's recommended to make the backup **after** encrypting the wallet.
 
-
-![Receive](http://92.222.69.86/images/12.png)
+![Receive](http://92.222.69.86/images/backup.png)
 
 
 
@@ -124,7 +123,7 @@ To access the backup option, we go into File/Backup Wallet and then we enter rou
 
 
 
-![Receive](http://92.222.69.86/images/13.png)
+![Receive](http://92.222.69.86/images/backup2.png)
 
 
 
@@ -134,57 +133,89 @@ After the backup’s name is entered and we’ve verified the route where the wa
 
 ### Restore wallet backup
 
-There’s currently no option to restore a backup from the UI, we need to do it manually. Please close the wallet before doing this. 
+Recent versions of the QTUM wallet have implemented backup management from the UI. It's a breeze to backup and restore your QTUM wallet!
 
-** On Windows: **
-
-​	Go to %appdata%/Qtum and copy the wallet.dat to that folder, here’s some screenshots showing the process *(we’re assuming the wallet is already backed up to the Documents folder)*:
-
-
-
-
-
-![Receive](http://92.222.69.86/images/15.png)
-
-
-
-First, we click on the search tool in Windows, and then we type %appdata%, click on the folder that shows and this will open the following:
-
-![Receive](http://92.222.69.86/images/16.png)
-
-Next, we open the Qtum folder and copy back our backup which in this example was located in Documents, we’ll be asked if we want to replace the file so we click on yes.
-
-![Receive](http://92.222.69.86/images/17.png)
-
-
+​
 
 ### On Mac:
 
-​	Go to ~/Library/Application\ Support/Qtum/ and copy the wallet.dat to that 			folder, here’s some screenshots showing the process *(we’re assuming the wallet is already **	**backed up to** **the Documents folder)*:
+Go to File -> Restore wallet, this will open a dialog which will allow us to restore directly from the Qtum-core QT wallet! 
 
 
 
-![Receive](http://92.222.69.86/images/18.png)
+![Receive](http://92.222.69.86/images/restore.png)
 
-![Receive](http://92.222.69.86/images/19.png)
+![Receive](http://92.222.69.86/images/restore2.png)
 
-![Receive](http://92.222.69.86/images/20.png)
+![Receive](http://92.222.69.86/images/restore3.png)
 
-Now we simply copy back the backed up wallet.dat to this folder, and then relaunch the Qtum Wallet, we have successfully restored from backup.
+Here we selected the wallet backup with the reindex option selected (salvagewallet can also be used if necessary).
+
+
+
+### On Windows
+
+
+
+
+
+It's just as easy on Windows, to restore our wallet, we simply go to File->Restore wallet. 
+
+
+
+![Receive](http://92.222.69.86/images/win/1.jpg)
+
+This opens up the following dialog which asks us to locate the wallet we want to restore from.
+
+![Receive](http://92.222.69.86/images/win/3.jpg)
+
+Here we're presented with the reindex/salvagewallet options. Most of the times you'll simply need to reindex, salvagewallet is only for extreme cases.
+
+![Receive](http://92.222.69.86/images/win/4.jpg)
+
+
+
+We got a final confirmation before proceeding to restore.
+
+This will close the wallet and reopen forcing a full blockchain reindex, it'll be quicker than syncing from scratch.
+
+![Receive](http://92.222.69.86/images/win/2.jpg)
+
+
 
 
 
 ### On Linux:
 
-​	Go to ~/.qtum/ and copy the wallet.dat and copy the wallet.dat there
+Who says Linux is hard to use?. On this example, we show how easy it is to backup and restore your QTUM wallet on Linux.
+
+![Receive](http://92.222.69.86/images/linux/4.jpg)
+
+As always, we can name our backup to something that makes sense for us.
+
+![Receive](http://92.222.69.86/images/linux/1.jpg)
+
+We also get a nice notification popup confirming our backup was succesfull 
+
+![Receive](http://92.222.69.86/images/linux/8.jpg)
+
+Time to Restore!. Just as on Windows and Mac, restoring your QTUM wallet it's incredibly simple!
+
+![Receive](http://92.222.69.86/images/linux/5.jpg)
 
 
 
-![Receive](http://92.222.69.86/images/21.png)
+![Receive](http://92.222.69.86/images/linux/10.jpg)
+
+![Receive](http://92.222.69.86/images/linux/9.jpg)
 
 
 
-This screenshot is taken on Lubuntu, the process will change depending on which UI/Desktop you’re using, however, the route will be the same: ~/.qtum/ 
+Voila! our wallet was restored!
+
+![Receive](http://92.222.69.86/images/linux/2.jpg)
+
+
 
 
 
