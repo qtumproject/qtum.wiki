@@ -1,3 +1,5 @@
+# Staking with a VPS
+
 Many users prefer using a VPS for staking purposes, it is safer than using your local machine and it is more convenient for most people as you don't need to leave your computer turned on 24/7, there are also some very cheap and stable solutions you can use.
 
 In this tutorial we'll show how to do this using **Vultr**  https://vultr.com which is a very stable, cost effective and fast provider with instances all over the world, the same principles apply to any other cloud provider you may prefer.
@@ -58,15 +60,47 @@ Once we have our credentials ready, we log in and see the following screen:
 
 
 
+### Install through repository (Ubuntu 16.04 -> 17.10 and Linux Mint)
+
+This is the recommended method for most users as it’s easier, faster and more convenient.
+	
+#### Obtaining signing key
+
+First, we need to obtain the Qtum signing key from the ubuntu keyserver, here's how:
+
+``` sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys BF5B197D ```
+
+This will download and add the Qtum signing key to your linux install.
+
+Adding repository to your APT sources.
+
+``` sudo su - Sudo to root first
+
+echo "deb http://repo.qtum.info/apt/ubuntu/ xenial main" >> /etc/apt/sources.list
+```
+This will add the repository to your APT sources file. NOTE: Please remember to change "xenial" for your Ubuntu version codename
+
+Refreshing APT sources and installing Qtum
+
+```
+sudo apt update && sudo apt install qtum
+```
+
+By doing this, we'll update our sources and install Qtum on our ubuntu Box
+
+To execute the daemon:
+
+``` qtumd -daemon```
+
+### Build on Ubuntu 16.04
+
+
 It's always good to refresh installed libraries, for that we do apt update && apt upgrade and just press enter when prompted. This will update all installed packages while also installing any available security updates.
 
 <img src="http://92.222.69.86/images/vultr4.png" width="800">
 
 Once we finish the update, let's proceed to installing dependencies and cloning the qtum sources from Github.
 
-
-
-### Build on Ubuntu
 
 ```
 
@@ -217,3 +251,38 @@ Just press ok when prompted, and you'll be able to log in. <img src="http://92.2
 Here we can see the /root/ folder of our VPS, this is where our wallet runs and has the wallet stored in /root/.qtum we can go ahead and double click the folder which will show us the following: <img src="http://92.222.69.86/images/filezilla10.png" width="800">
 
 Now all we need to do is scroll down to wallet.dat, right click and select download from the list. This will download the wallet.dat file to our computer, we've successfully backed up our Qtum wallet!.
+
+# Updating wallet
+
+### If you installed Qtum the old way (without using the repository)
+
+We highly recommend using the repository from now on, however, if you still want to compile the wallet yourself, here’s how to upgrade:
+**(Backup your wallet.dat first)**
+`
+cd ~/qtum/ 
+git pull
+./configure
+make
+qtum-cli stop
+make install
+qtumd -daemon
+`
+#### What happened there?
+- We updated the sources from the original build folder (if you don’t have it anymore, you need to pull the entire repo as was shown in the beginning of this tutorial).
+- We configured and built the new Qtum daemon
+- We stopped the old daemon
+- We installed the new daemon
+- We executed the new daemon
+
+
+### If you installed Qtum using the repo
+
+If you used the repository to install your Qtum wallet, it’s very easy to upgrade to a new version, all you have to do is the following:
+
+
+`apt update && apt upgrade`
+
+This will update the apt sources on your Linux box and install the latest packages, Qtum included. If you only want to upgrade Qtum: 
+
+`apt update && apt install —only-upgrade qtum`
+
