@@ -4,7 +4,7 @@
 
 
 
-We've published our official Qtum repository on http://repo.qtum.co, this repository supports the following distributions:
+We've published our official Qtum repository on http://repo.qtum.info, this repository supports the following distributions:
 
 ### Ubuntu 
 
@@ -34,7 +34,7 @@ This will download and add the Qtum signing key to your linux install.
 
 `sudo su` - Sudo to root first
 
-` echo "deb http://repo.qtum.co/apt/ubuntu/ xenial main" >> /etc/apt/sources.list`
+` echo "deb http://repo.qtum.info/apt/ubuntu/ xenial main" >> /etc/apt/sources.list`
 
 This will add the repository to your APT sources file. **NOTE:** Please remember to change "xenial" for your Ubuntu version codename <!--(for instance, Ubuntu 17.10 codename is artful, in this case you need to replace xenial for artful)-->
 
