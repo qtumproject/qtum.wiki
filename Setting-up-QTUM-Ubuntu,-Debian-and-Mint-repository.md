@@ -6,6 +6,13 @@
 
 We've published our official Qtum repository on http://repo.qtum.info, this repository supports the following distributions:
 
+### Debian
+
+8.x (Jessie)
+9.x (stretch)
+Testing (Buster)
+Unstable (Sid)
+
 ### Ubuntu 
 
 16.04 - 17.10
@@ -19,6 +26,8 @@ More distributions will be added in the future, this document will be updated to
 ### Tutorial focus
 
 This tutorial assumes you have a basic knowledge of linux and terminal usage, the entire process uses the linux terminal.
+
+## Installing on Ubuntu
 
 ### Obtaining signing key
 
@@ -44,7 +53,28 @@ This will add the repository to your APT sources file. **NOTE:** Please remember
 
 By doing this, we'll update our sources and install Qtum on our ubuntu Box
 
+## Installing on Debian
 
+Obtaining the Signing key in Debian is a bit different, but not complicated
+
+```wget -qO - http://repo.qtum.co/apt/public.key | sudo apt-key add - ```
+
+This downloads and installs the Qtum public key
+
+
+### Adding repository to your APT sources.
+
+`sudo su` - Sudo to root first
+
+` echo "deb http://repo.qtum.info/apt/debian/ stretch main" >> /etc/apt/sources.list`
+
+This will add the repository to your APT sources file. **NOTE:** Please remember to change "stretch" for your Debian version codename <!--(for instance, Ubuntu 8.x codename is jessie, in this case you need to replace stretch for jessie)-->
+
+### Refreshing APT sources and installing Qtum
+
+`sudo apt update && sudo apt install qtum`
+
+By doing this, we'll update our sources and install Qtum on our debian Box
 
 ### Launching Qtum
 
