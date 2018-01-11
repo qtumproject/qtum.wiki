@@ -8,10 +8,10 @@ We've published our official Qtum repository on http://repo.qtum.info, this repo
 
 ### Debian
 
-8.x (Jessie)
-9.x (stretch)
-Testing (Buster)
-Unstable (Sid)
+- 8.x (Jessie)
+- 9.x (stretch)
+- Testing (Buster)
+- Unstable (Sid)
 
 ### Ubuntu 
 
