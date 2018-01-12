@@ -4,7 +4,7 @@
 
 - [Official Qtum Usage Guide](https://github.com/qtumproject/qtum/wiki/Qtum-Wallet-Tutorial)
 - [Official Qtum VPS staking guide](https://github.com/qtumproject/qtum/wiki/How-to-Stake-QTUM-using-a-Linux-Virtual-Private-Server-(VPS)) 
-- [Official Qtum Ubuntu Repository](https://github.com/qtumproject/qtum/wiki/Setting-up-QTUM-Ubuntu-Mint-repository/)
+- [Official Qtum Ubuntu/Debian/Mint Repository](https://github.com/qtumproject/qtum/wiki/Setting-up-QTUM-Ubuntu,-Debian-and-Mint-repository)
 - [Official wallet recovery tutorial](https://github.com/qtumproject/qtum/wiki/Wallet-recovery-with---salvagewallet)
 - [How to Add Nodes](https://github.com/qtumproject/qtum/wiki/Adding-nodes)
 - [Official QRC20 guide](https://blog.qtum.org/qtum-core-qrc-20-tokens-1c2734d6290c) 
