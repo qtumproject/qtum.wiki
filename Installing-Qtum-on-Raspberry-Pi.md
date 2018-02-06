@@ -16,5 +16,6 @@ This will add the repository to your APT sources file.
 
 `sudo apt update && sudo apt install qtum`
 
-By doing this, we'll update our sources and install Qtum on our raspberry Box, which can act now as a staking server/node. All we need to do to launch the Qtum daemon is `qtumd -daemon` 
+By doing this, we'll update our sources and install Qtum on our raspberry Box, which can act now as a staking server/node. All we need to do to launch the Qtum daemon is type:
+`qtumd -daemon` 
 
