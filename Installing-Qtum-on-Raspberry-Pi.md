@@ -37,33 +37,33 @@ This will encrypt the wallet which in turn closes the daemon, you'll see the fol
 
 `wallet encrypted; Qtum server stopping, restart to run with encrypted wallet.` If you alreadby backed up before encrypting, you ** need to make a new backup. **
 
-qtum-cli getaccountaddress "" -> Right after launching the daemon, you can obtain your wallet address by typing this.
+`qtum-cli getaccountaddress` "" -> Right after launching the daemon, you can obtain your wallet address by typing this.
 
 You can send Qtum coins to the address we just obtained from the daemon, please remember that those transactions require at least 500+ confirmations before they become mature enough for staking.
 
-Staking
+## Staking
 
 Now that we've waited until we have at least 501 confirmations on our received transaction, we are elligible for staking, however, if our wallet is encrypted (which we did for security reasons) we won't be able to stake, let's open our wallet for staking using the command line!.
 
-qtum-cli walletpassphrase password 999999999
+`qtum-cli walletpassphrase password 999999999`
 
 The above command will unlock the walet for 31.6 Years! that should be enough for now. Please note, this will not unlock your backup, only the wallet that's running right now.
 
 Now that we've unlocked our wallet, we need to wait until we have more than 501 confirmations to be elligible for staking, if we already do, it's a matter of time which will vary depending on the network weight vs your wallet's weight.
 
-Checking Balance
+## Checking Balance
 
 To check your balance, type qtum-cli getinfo this will show general information, including your available balance and balance in staking
 
-Check transactions
+## Check transactions
 
 To check your transactions (incoming and outgoing) type qtum-cli listtransactions
 
-Check staking info
+## Check staking info
 
 To check Qtum's staking information, type qtum-cli getstakinginfo
 
-Staking tips
+## Staking tips
 
 Staking really depends on network weight vs your wallet’s weight which is based on the amount of coins you have, higher weight increases your chances of staking a block.
 
