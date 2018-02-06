@@ -19,3 +19,5 @@ This will add the repository to your APT sources file.
 By doing this, we'll update our sources and install Qtum on our raspberry Box, which can act now as a staking server/node. All we need to do to launch the Qtum daemon is type:
 `qtumd -daemon` 
 
+As soon as you type this, the wallet will create the wallet.dat file among other files (if they’re not already there). The wallet will run and begin syncing instantly from the other Blockchain nodes, this can take a few hours to complete so you can go ahead and have some coffee and let it synchronize.
+
