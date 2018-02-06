@@ -36,3 +36,43 @@ To do this, type the following on the command line:
 This will encrypt the wallet which in turn closes the daemon, you'll see the following message:
 
 `wallet encrypted; Qtum server stopping, restart to run with encrypted wallet.` If you alreadby backed up before encrypting, you ** need to make a new backup. **
+
+qtum-cli getaccountaddress "" -> Right after launching the daemon, you can obtain your wallet address by typing this.
+
+You can send Qtum coins to the address we just obtained from the daemon, please remember that those transactions require at least 500+ confirmations before they become mature enough for staking.
+
+Staking
+
+Now that we've waited until we have at least 501 confirmations on our received transaction, we are elligible for staking, however, if our wallet is encrypted (which we did for security reasons) we won't be able to stake, let's open our wallet for staking using the command line!.
+
+qtum-cli walletpassphrase password 999999999
+
+The above command will unlock the walet for 31.6 Years! that should be enough for now. Please note, this will not unlock your backup, only the wallet that's running right now.
+
+Now that we've unlocked our wallet, we need to wait until we have more than 501 confirmations to be elligible for staking, if we already do, it's a matter of time which will vary depending on the network weight vs your wallet's weight.
+
+Checking Balance
+
+To check your balance, type qtum-cli getinfo this will show general information, including your available balance and balance in staking
+
+Check transactions
+
+To check your transactions (incoming and outgoing) type qtum-cli listtransactions
+
+Check staking info
+
+To check Qtum's staking information, type qtum-cli getstakinginfo
+
+Staking tips
+
+Staking really depends on network weight vs your wallet’s weight which is based on the amount of coins you have, higher weight increases your chances of staking a block.
+
+If you have a large amount of coins, it’s a good idea to split those up in separate transactions, for instance, if you have 10.000 QTUM, it’s better to send 10 transactions of 1000 QTUM each to your wallet, each one generates a UTXO input which will take part in staking. This optimizes the staking process and works much better than just one large 10.000 QTUM input.
+
+If you want to split your coins into different addresses inside your VPS wallet, type the following to obtain new addresses inside your wallet: qtum-cli getnewaddress Each time you type this, you’ll get a new address, QTUM can generate any amount of addresses you want, but please keep in mind, if you do go over 100 new address, you might want to make a new backup of your wallet.
+
+
+## Updating wallet
+
+We’re always launching new updates, sometimes it’s to add new features or fix bugs. In any case, updating is a breeze, all you have to do is type
+` apt update && apt install —only-upgrade qtum `
