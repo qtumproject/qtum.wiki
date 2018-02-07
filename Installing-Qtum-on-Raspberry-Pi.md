@@ -9,6 +9,8 @@ This downloads and installs the Qtum public key
 `sudo su` - Sudo to root first
 
 ` echo "deb http://repo.qtum.info/apt/raspbian/ jessie main" >> /etc/apt/sources.list`
+or
+` echo "deb http://repo.qtum.info/apt/raspbian/ stretch main" >> /etc/apt/sources.list`
 
 This will add the repository to your APT sources file. 
 
