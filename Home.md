@@ -3,6 +3,7 @@
 ### Basic usage resources:
 
 - [Official Qtum Usage Guide](https://github.com/qtumproject/qtum/wiki/Qtum-Wallet-Tutorial)
+- [Official Qtum Web wallet Usage Guide](https://github.com/qtumproject/qtum/wiki/QTUM-WebWallet-usage) 
 - [Official Qtum VPS staking guide](https://github.com/qtumproject/qtum/wiki/How-to-Stake-QTUM-using-a-Linux-Virtual-Private-Server-(VPS)) 
 - [Official Qtum Ubuntu/Debian/Mint Repository](https://github.com/qtumproject/qtum/wiki/Setting-up-QTUM-Ubuntu,-Debian-and-Mint-repository)
 - [Official Raspberry Pi installation and usage guide](https://github.com/qtumproject/qtum/wiki/Installing-Qtum-on-Raspberry-Pi)
