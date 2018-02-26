@@ -63,7 +63,7 @@ Once we have our credentials ready, we log in and see the following screen:
 ### Install through repository (Ubuntu 16.04 -> 17.10 and Linux Mint)
 
 This is the recommended method for most users as it’s easier, faster and more convenient.
-	
+​	
 #### Obtaining signing key
 
 First, we need to obtain the Qtum signing key from the ubuntu keyserver, here's how:
@@ -175,9 +175,9 @@ You can send Qtum coins to the address we just obtained from the daemon, please 
 
 Now that we've waited until we have at least 501 confirmations on our received transaction, we are elligible for staking, however, if our wallet is encrypted (which we did for security reasons) we won't be able to stake, let's open our wallet for staking using the command line!.
 
-`qtum-cli walletpassphrase password 999999999`
+`qtum-cli walletpassphrase password 999999999 true`
 
-The above command will unlock the walet for 31.6 Years! that should be enough for now. Please note, this will not unlock your backup, only the wallet that's running right now.
+The above command will unlock the walet **for staking only** for 31.6 Years! that should be enough for now. Please note, this will not unlock your backup, only the wallet that's running right now.
 
 Now that we've unlocked our wallet, we need to wait until we have more than 501 confirmations to be elligible for staking, if we already do, it's a matter of time which will vary depending on the network weight vs your wallet's weight. 
 
@@ -285,4 +285,3 @@ If you used the repository to install your Qtum wallet, it’s very easy to upgr
 This will update the apt sources on your Linux box and install the latest packages, Qtum included. If you only want to upgrade Qtum: 
 
 `apt update && apt install —only-upgrade qtum`
-
