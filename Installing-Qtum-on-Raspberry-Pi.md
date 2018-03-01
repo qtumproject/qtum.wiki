@@ -47,7 +47,7 @@ You can send Qtum coins to the address we just obtained from the daemon, please 
 
 Now that we've waited until we have at least 501 confirmations on our received transaction, we are elligible for staking, however, if our wallet is encrypted (which we did for security reasons) we won't be able to stake, let's open our wallet for staking using the command line!.
 
-`qtum-cli walletpassphrase password 999999999`
+`qtum-cli walletpassphrase password 999999999 true`
 
 The above command will unlock the walet for 31.6 Years! that should be enough for now. Please note, this will not unlock your backup, only the wallet that's running right now.
 
@@ -77,4 +77,4 @@ If you want to split your coins into different addresses inside your VPS wallet,
 ## Updating wallet
 
 We’re always launching new updates, sometimes it’s to add new features or fix bugs. In any case, updating is a breeze, all you have to do is type
-` apt update && apt install —only-upgrade qtum `
+` sudo apt update && sudo apt install —only-upgrade qtum `
