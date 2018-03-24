@@ -1,4 +1,4 @@
-# QTUM Best practices 
+
 
 In this document we'll take a look at how to safely use our QTUM wallet. Please keep in mind these VERY IMPORTANT topics:
 
