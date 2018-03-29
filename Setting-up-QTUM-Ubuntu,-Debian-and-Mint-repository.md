@@ -4,7 +4,7 @@
 
 
 
-We've published our official Qtum repository on http://repo.qtum.info, this repository supports the following distributions:
+We've published our official Qtum repository on http://repo.qtum.info or http://repo.qtum.org, this repository supports the following distributions:
 
 ### Debian
 
